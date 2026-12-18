@@ -30,6 +30,7 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 
 body {
@@ -37,6 +38,7 @@ body {
   background: var(--bg);
   color: var(--text);
   line-height: 1.65;
+  overflow-x: hidden;
   transition: background 0.25s ease, color 0.25s ease;
 }
 
@@ -285,7 +287,12 @@ h1 {
 .fn { color: #60a5fa; }
 .str { color: #4ade80; }
 
-/* Sections */
+.hero-grid > *,
+.about-grid > *,
+.projects-grid > *,
+.edu-grid > * {
+  min-width: 0;
+}
 .section {
   padding: 76px 0;
 }
@@ -584,5 +591,15 @@ h2 {
 
   .menu-toggle {
     display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .hero {
+    padding: 48px 0 48px;
+  }
+
+  .brand-logo {
+    height: 46px;
   }
 }
