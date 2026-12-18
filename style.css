@@ -1,25 +1,25 @@
 :root {
-  --bg: #0b0f19;
-  --bg-alt: #111827;
-  --surface: rgba(23, 31, 48, 0.78);
-  --border: rgba(148, 163, 184, 0.16);
-  --text: #f1f5f9;
-  --text-muted: #94a3b8;
-  --accent: #6366f1;
-  --accent-2: #22d3ee;
-  --shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.5);
+  --bg: #09090b;
+  --bg-alt: #121215;
+  --surface: rgba(24, 24, 28, 0.86);
+  --border: rgba(255, 255, 255, 0.12);
+  --text: #f4f4f5;
+  --text-muted: #a1a1aa;
+  --accent: #71717a;
+  --accent-2: #e4e4e7;
+  --shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.65);
 }
 
 [data-theme="light"] {
   --bg: #f8fafc;
-  --bg-alt: #eef2f7;
-  --surface: rgba(255, 255, 255, 0.9);
-  --border: rgba(15, 23, 42, 0.1);
-  --text: #0f172a;
-  --text-muted: #475569;
-  --accent: #4f46e5;
-  --accent-2: #0891b2;
-  --shadow: 0 14px 30px -12px rgba(15, 23, 42, 0.12);
+  --bg-alt: #eef2f6;
+  --surface: rgba(255, 255, 255, 0.94);
+  --border: rgba(15, 23, 42, 0.12);
+  --text: #09090b;
+  --text-muted: #52525b;
+  --accent: #27272a;
+  --accent-2: #18181b;
+  --shadow: 0 14px 30px -12px rgba(9, 9, 11, 0.12);
 }
 
 * {
@@ -73,10 +73,15 @@ body {
 }
 
 .brand-logo {
-  height: 86px;
+  height: 65px;
   width: auto;
   object-fit: contain;
   display: block;
+  transition: filter 0.25s ease;
+}
+
+[data-theme="light"] .brand-logo {
+  filter: brightness(0);
 }
 
 .nav-links {
@@ -439,6 +444,16 @@ h2 {
   padding: 3px 10px;
   border-radius: 999px;
   margin-bottom: 10px;
+}
+
+[data-theme="light"] .edu-status.done {
+  background: rgba(22, 163, 74, 0.12);
+  color: #15803d;
+}
+
+[data-theme="light"] .edu-status.ongoing {
+  background: rgba(217, 119, 6, 0.12);
+  color: #b45309;
 }
 
 .edu-status.done {
