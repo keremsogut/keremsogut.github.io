@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kerem Söğüt | Portfolyo &amp; CV</title>
+  <meta name="description" content="Kerem Söğüt — Robotik ve Yapay Zeka Öğrencisi, Python &amp; C Geliştirici, Elektronik ve Robotik Portfolyosu." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand">
+        <span class="brand-dot"></span>
+        <span>Kerem Söğüt</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#hakkimda">Hakkımda</a>
+        <a href="#deneyim">Deneyim &amp; Projeler</a>
+        <a href="#egitim">Eğitim &amp; Sertifikalar</a>
+        <a href="#iletisim">İletişim</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Tema değiştir" title="Aydınlık / Karanlık Mod">
+          <span class="theme-icon">☀️</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menüyü aç/kapat">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge">Robotik &amp; Yapay Zeka • Python &amp; C</div>
+          <h1>Merhaba, Ben <span class="gradient-text">Kerem Söğüt</span></h1>
+          <p class="hero-desc">
+            Kocaeli Üniversitesi <strong>Robotik ve Yapay Zeka</strong> 2. sınıf öğrencisi,
+            Python &amp; C geliştiricisi ve girişimciyim. Teknolojiyi kullanarak gerçek dünya sorunlarını
+            çözmeyi, elektronik devrelerden otonom sistemlere kadar uçtan uca projeler üretmeyi seviyorum.
+          </p>
+          <div class="hero-cta">
+            <a href="#deneyim" class="btn btn-primary">Projelerimi İncele</a>
+            <a href="#iletisim" class="btn btn-secondary">İletişime Geç</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <span class="stat-value">TÜBİTAK 2209-B</span>
+              <span class="stat-label">Araştırma Projesi</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value">FRC &amp; İHA</span>
+              <span class="stat-label">Robotik Deneyimi</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value">B2 İngilizce</span>
+              <span class="stat-label">Upper-Intermediate</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="code-window">
+            <div class="code-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="code-title">kerem_profile.py</span>
+            </div>
+            <pre><code><span class="kw">class</span> <span class="cls">KeremSogut</span>:
+    <span class="kw">def</span> <span class="fn">__init__</span>(self):
+        self.role = <span class="str">"Robotik &amp; Yapay Zeka Öğrencisi"</span>
+        self.university = <span class="str">"Kocaeli Üniversitesi"</span>
+        self.skills = [
+            <span class="str">"Python"</span>, <span class="str">"C / C++"</span>,
+            <span class="str">"Elektronik &amp; Devreler"</span>,
+            <span class="str">"SOLIDWORKS (2D/3D)"</span>,
+            <span class="str">"Otonom Sistemler &amp; İHA"</span>
+        ]
+
+    <span class="kw">def</span> <span class="fn">status</span>(self):
+        <span class="kw">return</span> <span class="str">"Yeni projeler üretmeye hazır 🚀"</span></code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hakkımda -->
+    <section class="section" id="hakkimda">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">01 / Hakkımda</span>
+          <h2>Ben Kimim &amp; Neler Yapıyorum?</h2>
+        </div>
+        <div class="about-grid">
+          <div class="card about-text">
+            <p>
+              19 yaşındayım ve <strong>Kocaeli Üniversitesi Robotik ve Yapay Zeka</strong> bölümü
+              2. sınıf öğrencisiyim. Lise eğitimimi <strong>Ankara Çubuk Fatih Sultan Mehmet Mesleki
+              ve Teknik Anadolu Lisesi</strong> Elektrik-Elektronik bölümünde tamamladım (2020–2024).
+            </p>
+            <p>
+              Programlama, elektronik, robotik ve mekanik içeren her alanda aktif olarak çalışıyorum.
+              Bugüne kadar hem sahada hem de saha arkasında birçok proje, yarışma ve staj çalışmasında
+              yer aldım; otomasyon araçları, mikrodenetleyici tabanlı sistemler ve otonom robotlar
+              geliştirmeye devam ediyorum.
+            </p>
+          </div>
+          <div class="skills-grid">
+            <div class="card skill-card">
+              <div class="skill-icon">💻</div>
+              <h3>Yazılım Geliştirme</h3>
+              <p>Python ile otomasyon ve web araçları, C/C++ ile mikrodenetleyici programlama.</p>
+            </div>
+            <div class="card skill-card">
+              <div class="skill-icon">🤖</div>
+              <h3>Robotik &amp; Otonom Sistemler</h3>
+              <p>Endüstriyel robotlar, İHA droneları, çizgi izleyen ve renk algılayan otonom sistemler.</p>
+            </div>
+            <div class="card skill-card">
+              <div class="skill-icon">⚡</div>
+              <h3>Elektronik &amp; Tasarım</h3>
+              <p>Elektronik devre elemanları, sensör entegrasyonu, SOLIDWORKS 2D/3D ürün tasarımı.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Deneyim & Projeler -->
+    <section class="section section-alt" id="deneyim">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">02 / Deneyim &amp; Projeler</span>
+          <h2>Sahada &amp; Laboratuvarda Ürettiklerim</h2>
+        </div>
+        <div class="projects-grid">
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="project-badge">TÜBİTAK 2209-B</span>
+              <span class="project-year">Araştırma Projesi</span>
+            </div>
+            <h3>4 Eksenli Haptik Geri Bildirimli Robot Kol</h3>
+            <p>
+              Laboratuvar ortamında insan elinin tutamayacağı veya yeterli güç uygulayamayacağı
+              cisimleri uzaktan kontrol etmek için geliştirilen 4 eksenli robot kol projesi.
+              Kontrol eldiveni üzerinde haptik geri bildirim, ısı/sıcaklık ve basınç sensörlerinin
+              sayısal değerlerini anlık gösteren dijital ekran yer almaktadır.
+            </p>
+            <div class="tags">
+              <span>Robotik</span><span>Haptik Sensör</span><span>Gömülü Sistemler</span>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="project-badge">Staj Deneyimi</span>
+              <span class="project-year">2023</span>
+            </div>
+            <h3>Promec Mühendislik</h3>
+            <p>
+              Elektrik-Elektronik ve ağırlıklı olarak Elektronik departmanında stajyer olarak görev
+              aldım. Mikrodenetleyiciler üzerinde program yükleme, hata analizleri ve testler
+              gerçekleştirdim; SOLIDWORKS üzerinde 2D ve 3D model/ürün tasarımları yaptım.
+            </p>
+            <div class="tags">
+              <span>Mikrodenetleyici</span><span>SOLIDWORKS</span><span>Elektronik Test</span>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="project-badge">Kulüp &amp; Ar-Ge</span>
+              <span class="project-year">2022 – 2024</span>
+            </div>
+            <h3>Agat Robotic / Robo-Çubuk Kulübü</h3>
+            <p>
+              İHA Droneları, otonom renk algılama mantığı ile çöp ayrıştırma ve toplama robotu ve
+              otonom çizgi izleyen robot geliştirmelerinde bulundum. Robotik ve drone uygulamalarında
+              prototip üretimi, hata analizi ve iyileştirme çalışmaları yürüttüm.
+            </p>
+            <div class="tags">
+              <span>İHA / Drone</span><span>Otonom Robot</span><span>Prototipleme</span>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-top">
+              <span class="project-badge">Yarışma</span>
+              <span class="project-year">FRC</span>
+            </div>
+            <h3>FRC (First Robotics Competition)</h3>
+            <p>
+              Agat Robotic / Robo-Çubuk Kulübü ile katıldığımız FRC yarışmalarında saha arkasında
+              İHA droneları, otonom çizgi izleyen robot ve çeşitli robotik sistemlerde prototip
+              üretimi, hata analizi ve teknik iyileştirme süreçlerinde aktif rol aldım.
+            </p>
+            <div class="tags">
+              <span>FRC</span><span>Takım Çalışması</span><span>Hata Analizi</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Eğitim & Sertifikalar -->
+    <section class="section" id="egitim">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">03 / Eğitim &amp; Sertifikalar</span>
+          <h2>Akademik Geçmiş &amp; Yetkinlikler</h2>
+        </div>
+        <div class="edu-grid">
+          <div class="card edu-card">
+            <div class="edu-status done">Tamamlandı</div>
+            <h3>🇬🇧 İngilizce Kursu — B2 (Upper-Intermediate)</h3>
+            <p class="edu-org">İngiliz Kültür Yabancı Dil Kursu</p>
+            <p class="edu-meta">Sertifika Kodu: <code>8882305712</code></p>
+            <a href="https://verifiedportfolios.com" target="_blank" rel="noopener" class="edu-link">
+              Sertifikayı Doğrula (Verified Portfolios) &rarr;
+            </a>
+          </div>
+
+          <div class="card edu-card">
+            <div class="edu-status done">Tamamlandı (2020–2024)</div>
+            <h3>⚡ Elektrik - Elektronik Teknisyenliği</h3>
+            <p class="edu-org">Ankara Çubuk Fatih Sultan Mehmet MTAL</p>
+            <p class="edu-meta">Seviye: Orta Seviye (Medium)</p>
+          </div>
+
+          <div class="card edu-card">
+            <div class="edu-status ongoing">Devam Ediyor</div>
+            <h3>🐍 İleri Seviye Python Programlama Kursu</h3>
+            <p class="edu-org">Kılavuz Gençlik — Kocaeli Büyükşehir Belediyesi</p>
+            <p class="edu-meta">Seviye: İleri Seviye (Advanced)</p>
+          </div>
+
+          <div class="card edu-card">
+            <div class="edu-status ongoing">Devam Ediyor</div>
+            <h3>🤖 Robotik Programlama Kursu</h3>
+            <p class="edu-org">Kılavuz Gençlik — Kocaeli Büyükşehir Belediyesi</p>
+            <p class="edu-meta">Seviye: Orta Seviye (Medium)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- İletişim -->
+    <section class="section section-alt" id="iletisim">
+      <div class="container contact-box">
+        <div class="section-header center">
+          <span class="section-tag">04 / İletişim</span>
+          <h2>Birlikte Çalışalım</h2>
+          <p>Projeler, iş birlikleri veya sorularınız için bana doğrudan ulaşabilirsiniz.</p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:keremsogut6@gmail.com" class="contact-pill">
+            <span>✉️</span> keremsogut6@gmail.com
+          </a>
+          <a href="https://github.com/keremsogut" target="_blank" rel="noopener" class="contact-pill">
+            <span>💻</span> GitHub / keremsogut
+          </a>
+          <a href="https://linkedin.com/in/keremsogut" target="_blank" rel="noopener" class="contact-pill">
+            <span>🔗</span> LinkedIn / keremsogut
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Kerem Söğüt. Tüm hakları saklıdır.</p>
+      <a href="#hero" class="back-top">Yukarı Çık &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
