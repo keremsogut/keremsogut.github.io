@@ -336,7 +336,7 @@ h2 {
   display: grid;
   grid-template-columns: 1fr 1.2fr;
   gap: 24px;
-  align-items: start;
+  align-items: stretch;
 }
 
 .about-text p + p {
@@ -351,6 +351,15 @@ h2 {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 16px;
+  height: 100%;
+  align-items: stretch;
+}
+
+.skill-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  height: 100%;
 }
 
 .skill-icon {
@@ -602,4 +611,93 @@ h2 {
   .brand-logo {
     height: 46px;
   }
+}
+
+/* Devamını Oku Butonu & Modal */
+.read-more-btn {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.read-more-btn:hover {
+  background: color-mix(in srgb, var(--text) 8%, transparent);
+  border-color: var(--accent-2);
+}
+
+.modal-backdrop {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  background: rgba(0, 0, 0, 0.72);
+  backdrop-filter: blur(6px);
+  padding: 20px;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-backdrop.open {
+  display: flex;
+}
+
+.modal-card {
+  position: relative;
+  width: min(640px, 100%);
+  max-height: 85vh;
+  overflow-y: auto;
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: var(--shadow);
+  color: var(--text);
+}
+
+.modal-card h3 {
+  font-size: 1.3rem;
+  margin: 12px 0 14px;
+  padding-right: 28px;
+}
+
+.modal-close {
+  position: absolute;
+  top: 16px;
+  right: 18px;
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  font-size: 1.8rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.modal-close:hover {
+  color: var(--text);
+}
+
+.modal-body h4 {
+  font-size: 0.92rem;
+  color: var(--accent-2);
+  margin: 14px 0 6px;
+}
+
+.modal-body p,
+.modal-body li {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  line-height: 1.65;
+}
+
+.modal-body ul {
+  padding-left: 18px;
 }

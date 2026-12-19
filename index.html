@@ -208,6 +208,7 @@
             <div class="tags">
               <span>Görüntü İşleme</span><span>Yapay Zekâ</span><span>İSG &amp; Otomasyon</span><span>Web Panel</span>
             </div>
+            <button type="button" class="read-more-btn" data-project="sentinel">Devamını Oku &rarr;</button>
           </article>
 
           <article class="card project-card">
@@ -261,6 +262,7 @@
             <div class="tags">
               <span>Robotik</span><span>Haptik Sensör</span><span>Gömülü Sistemler</span>
             </div>
+            <button type="button" class="read-more-btn" data-project="tubitak">Devamını Oku &rarr;</button>
           </article>
 
           <article class="card project-card">
@@ -277,6 +279,7 @@
             <div class="tags">
               <span>İHA / Drone</span><span>Otonom Robot</span><span>Prototipleme</span>
             </div>
+            <button type="button" class="read-more-btn" data-project="agat">Devamını Oku &rarr;</button>
           </article>
 
           <article class="card project-card">
@@ -293,6 +296,7 @@
             <div class="tags">
               <span>FRC</span><span>Takım Çalışması</span><span>Hata Analizi</span>
             </div>
+            <button type="button" class="read-more-btn" data-project="frc">Devamını Oku &rarr;</button>
           </article>
         </div>
       </div>
@@ -390,6 +394,16 @@
       <a href="#hero" class="back-top">Yukarı Çık &uarr;</a>
     </div>
   </footer>
+
+  <!-- Proje Detay Modal -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Kapat">&times;</button>
+      <span class="project-badge" id="modalBadge"></span>
+      <h3 id="modalTitle"></h3>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>
