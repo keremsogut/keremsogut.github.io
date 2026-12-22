@@ -38,16 +38,23 @@ const projectDetails = {
     badge: "TEKNOFEST 2242 • Türkiye 5. (2026)",
     title: "SENTINEL: Teknolojinin Endüstriyel Güvenlik Sistemleri ile Entegresi",
     html: `
+      <h4>Projenin Amacı<h4>
+      <p>Sanayi ve üretim sahalarında
+      İSG standartlarını en üst düzeye çıkarmak için görüntü işleme ve yapay zekâ ile
+      kişisel koruyucu donanım kullanımı, tehlikeli bölge ihlalleri ve olası iş kazalarını
+      kesintisiz takip eden; olayları zaman damgalı veri tabanına işleyip web panel üzerinden
+      raporlayan çok katmanlı otonom izleme ve uyarı sistemi.</p>
       <h4>Rolüm</h4>
-      <p>Takım Kaptanı &amp; Yazılım Sorumlusu</p>
+      <p>Takım Kaptanı &amp; Yazılım Sorumlusu<p>
       <h4>Yaptıklarım</h4>
-      <p>Projenin analiz web sayfasını, genel yazılım kodlamasını ve görüntü işleme kısmını üstlendim. Sistemi denemek için izin aldığımız ve anlaştığımız fabrikaya özel veri seti eğittim.</p>
+      <p>Projenin analiz web sayfasını, genel yazılım kodlamasını, görüntü işlemesini, Raspberry Pi 4 ü bilgisayar ile haberleştirme ve sistemi denemek için izin aldığımız ve anlaştığımız fabrikaya özel veri seti eğitimi üzerine çalıştım.</p>
       <h4>Kullanılan Teknolojiler</h4>
       <ul>
         <li>YOLOv8</li>
         <li>Bilgisayarlı Görü &amp; Görüntü İşleme</li>
         <li>HTML Tabanlı Analiz Web Sayfası</li>
       </ul>
+
       <h4>Kullanılan Malzemeler</h4>
       <ul>
         <li>Raspberry Pi 4 (4GB)</li>
@@ -59,10 +66,24 @@ const projectDetails = {
     badge: "TÜBİTAK 2209-B • Araştırma Projesi",
     title: "4 Eksenli Haptik Geri Bildirimli Robot Kol",
     html: `
+      <h4>Projenin Amacı<h4>
+      <p>Laboratuvar ortamında insan elinin tutamayacağı ve yeterli güç uygulayamayacağı cisimleri uzaktan kontrol etmek için geliştirilen 4 eksenli robot kol projesi. Kontrol için kolluk tasarlandı.
+      Kolluk üzerinde haptik geri bildirim, ısı/sıcaklık ve basınç sensörlerinin sayısal değerlerini anlık gösteren dijital ekran yer almaktadır.</p>
       <h4>Rolüm</h4>
       <p>Donanım ve Elektronik Ağırlıklı Geliştirici — Araştırmacı</p>
       <h4>Yaptıklarım</h4>
       <p>Projenin donanım, mekanik ve yazılım kısmını 1 arkadaşımla ortak olarak yürüttüm. Ağırlıklı olarak donanım ve elektronik geliştirme süreçlerini üstlendim.</p>
+      <h4>Kullanılan Malzemeler</h4>
+      <ul>
+        <li>Robotun bütün eklem ve mekanik parçaları 3D yazıcıdan basıldı.</li>
+        <li>ESP32 WROOM-32 DevKit V1</li>
+        <li>MG996R Servo x4, MG90S Servo x3 </li>
+        <li>608 Rulman x1, 6203 Rulman x2</li>
+        <li>Çeşitli bağlantı elemanları. (Civata, Jumper kabloları...) </li>
+        <li>Adafruit tipi flex basnıç sensörü </li>
+        <li>FSR basınç Sensörü </li>
+        <li>7.4V Li-Po pil</li>
+      </ul>
     `
   },
   agat: {
